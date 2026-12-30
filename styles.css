@@ -1,0 +1,76 @@
+* { box-sizing: border-box }
+:root { --ink:#203e31; --green:#416b46; --line:#dedfd1; --paper:#fcfaf2 }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 "Segoe UI",Arial,sans-serif }
+.wrap { width:min(1100px,89%); margin:auto }
+a { color:inherit; text-underline-offset:4px }
+a:hover { color:#517348; text-decoration:underline }
+header { border-bottom:1px solid var(--line) }
+.bar, nav, .brand, .button, .outline { display:flex; align-items:center }
+.bar { justify-content:space-between; padding:21px 0 }
+.bar a, .button { text-decoration:none }
+.brand { gap:10px; font:bold 27px Georgia,serif; letter-spacing:-1px }
+nav { gap:38px; font-size:16px; font-weight:600 }
+.outline,.button { gap:13px; border-radius:40px; line-height:1.2 }
+.outline { padding:10px 19px; border:1.5px solid }
+.outline:hover { background:#e6eedc }
+.button { display:inline-flex; padding:15px 24px; background:#29553d; color:white; font-weight:600; font-size:16px }
+.button span,.outline span { font:22px/1 Arial,sans-serif }
+.button:hover { background:#183c2b; color:white; text-decoration:none }
+.hero,.feature,.landing { display:grid; grid-template-columns:1fr 1fr; align-items:center }
+.hero { padding:clamp(50px,6vw,90px) 0 }
+.hero h1 { font-size:min(5.6vw,69px) }
+h1,h2,h3,.lead { margin:0; font:bold clamp(50px,6.15vw,84px)/1.04 Georgia,serif; letter-spacing:-.05em }
+em,h3 span,.landing h1 span { color:var(--green) }
+em { position:relative; white-space:nowrap }
+em:after { position:absolute; content:""; width:57%; height:12%; border-top:5px solid #efbf65; border-radius:50%; right:3%; bottom:-11%; transform:rotate(-2deg) }
+p { color:#47574e; margin:18px 0 26px; text-wrap:pretty }
+.hero p { max-width:445px; margin:32px 0 28px; font-size:20px }
+.desk { width:100% }
+h2 { font-size:40px; letter-spacing:-.035em }
+#apps { scroll-margin-top:25px }
+#apps h2 { display:flex; align-items:center; gap:24px; margin-bottom:26px }
+#apps h2:after { content:""; flex:1; border-top:1px solid var(--line) }
+.feature { background:#e5eed9; border:1px solid #d2dfc4; border-radius:30px; padding:44px 6%; grid-template-columns:55% 45% }
+.tag { display:inline-block; background:#cddfbf; padding:5px 13px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.4px; border-radius:20px }
+h3 { font-size:54px; margin-top:14px }
+.feature p { max-width:450px; font-size:18px; margin-top:12px }
+.mascot { position:relative; mix-blend-mode:multiply; text-align:center }
+.mascot img { display:block; width:min(100%,390px); margin:-10% auto; filter:contrast(1.07) }
+.mascot:after { content:"z Z"; position:absolute; top:4%; right:18%; color:#648452; font:bold italic 34px Georgia; transform:rotate(-14deg) }
+footer.bar { margin-top:74px; padding:30px 0; border-top:1px solid var(--line) }
+footer nav { font-size:14px }
+.landing { padding-top:68px; gap:5% }
+.lead { font-size:30px; font-style:italic; margin:16px 0 28px }
+.landing h2,.document h2 { font-size:29px; margin:36px 0 12px }
+.policy { display:inline-block; margin:12px 16px }
+.phone { width:min(100%,305px); justify-self:center; border:8px solid var(--ink); border-radius:36px; box-shadow:0 18px 45px #26451e21 }
+.document { max-width:730px; margin:60px auto; overflow-wrap:anywhere }
+.document h1 { font-size:clamp(42px,6vw,65px); margin-top:24px }
+.document a { color:var(--green); font-weight:600 }
+details { border-bottom:1px solid var(--line) }
+summary { cursor:pointer; padding:17px 0; font-weight:600 }
+details p { margin-top:0 }
+@media(max-width:760px) {
+  .bar { padding:15px 0 }
+  .brand { font-size:21px; gap:5px }
+  .brand img { width:34px; height:34px }
+  nav { gap:16px; font-size:14px }
+  .outline { padding:7px 12px; gap:5px }
+  .hero,.feature,.landing { grid-template-columns:100%; text-align:center; gap:24px }
+  .hero { padding:48px 0 30px }
+  .hero p,.feature p { margin:24px auto; font-size:17px }
+  .hero h1 { font-size:min(10.9vw,68px) }
+  .desk,.mascot { width:min(100%,400px); margin:auto }
+  h2 { font-size:33px }
+  h3 { font-size:44px }
+  .feature { padding:32px 6%; overflow:hidden }
+  .mascot { max-width:270px }
+  .landing,.document { margin-top:36px; padding:0 }
+  footer.bar { margin-top:42px; flex-direction:column; gap:12px }
+}
+@media(max-width:500px) {
+  header .bar { flex-direction:column; gap:10px }
+  header nav { gap:30px }
+  .outline { padding:0; border:0 }
+  .outline span { font-size:16px }
+}
